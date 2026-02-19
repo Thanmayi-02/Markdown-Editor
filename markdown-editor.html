@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Markdown Editor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <h1>📝 Markdown Editor</h1>
+        <div class="header-actions">
+            <button class="btn-clear" id="clearBtn">Clear</button>
+            <button class="btn-save" id="saveBtn">Save</button>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="container">
+        <!-- Editor Panel -->
+        <section class="editor-panel">
+            <div class="panel-header">
+                <h2>✍️ Editor</h2>
+            </div>
+            <textarea 
+                id="markdownInput" 
+                class="markdown-input" 
+                placeholder="Start typing your Markdown here...
+
+# Heading 1
+## Heading 2
+
+**Bold text** and *italic text*
+
+- List item 1
+- List item 2
+
+1. Numbered item
+2. Another item
+
+[Link text](https://example.com)
+
+![Image alt text](image-url.jpg)
+
+`inline code`
+
+```
+code block
+```
+"
+            ></textarea>
+        </section>
+
+        <!-- Preview Panel -->
+        <section class="preview-panel">
+            <div class="panel-header">
+                <h2>👁️ Preview</h2>
+            </div>
+            <div id="markdownPreview" class="markdown-preview">
+                <p class="empty-message">Your formatted text will appear here...</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
